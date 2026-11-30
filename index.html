@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>郑建捷 Jianjie Zheng · 客户端开发</title>
+<meta name="description" content="郑建捷（Jianjie Zheng），厦门大学软件工程本科在读，方向为移动客户端与端侧工程：Kotlin Multiplatform、Android 前台服务、Rust/Tauri 桌面客户端，以及把大模型接入业务流程。" />
+<meta property="og:title" content="郑建捷 Jianjie Zheng · 客户端开发" />
+<meta property="og:description" content="厦门大学软件工程本科在读｜Kotlin Multiplatform · Android · Rust/Tauri · LLM 应用" />
+<meta property="og:type" content="website" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230052d9'/%3E%3Ctext x='50' y='71' font-size='56' text-anchor='middle' fill='white' font-family='sans-serif'%3EZ%3C/text%3E%3C/svg%3E" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="wrap">
+  <nav class="topbar">
+    <a href="#projects">项目</a>
+    <a href="#skills">技能</a>
+    <a href="#education">教育</a>
+    <a href="#contact">联系</a>
+  </nav>
+</div>
+
+<header class="hero wrap">
+  <h1>郑建捷<span class="en">JIANJIE ZHENG</span></h1>
+  <p class="sub">厦门大学 · 信息学院 · 软件工程本科（2023.09–2027.06，预计）｜已获本校推免资格</p>
+  <p class="lead">
+    做移动端与桌面端的客户端开发：用 Kotlin Multiplatform 把共享逻辑与平台能力隔开，
+    用 Rust + Tauri 独立交付 Windows 客户端，也把大模型的结构化输出接进真实业务流程。
+    目前在找移动客户端 / 端侧工程方向的实习。
+  </p>
+
+  <div class="chips">
+    <span class="chip">Kotlin Multiplatform</span>
+    <span class="chip">Android 前台服务</span>
+    <span class="chip">Rust / Tauri 2</span>
+    <span class="chip">SQLite / SQLDelight</span>
+    <span class="chip">LLM 应用</span>
+  </div>
+
+  <div class="links">
+    <a class="btn solid" href="assets/resume.pdf">简历 PDF</a>
+    <a class="btn" href="https://github.com/sugarior">GitHub</a>
+    <a class="btn" href="https://gitee.com/letter7/ear-trace">Gitee</a>
+  </div>
+</header>
+
+<main>
+
+  <section id="projects" class="wrap">
+    <h2>精选项目</h2>
+    <div class="cards">
+
+      <article class="card">
+        <h3>耳迹 EarTrace</h3>
+        <p class="meta">Android 端侧听力健康管理 · 四人团队核心开发者 · 2026.01–08</p>
+        <ul>
+          <li>主导 Kotlin Multiplatform 分层架构，风险评估逻辑下沉共享模块，Android 侧通过接口接入采集与设备控制，桌面 Mock 支撑联调。</li>
+          <li>参与 Android 前台服务与评估链路，依据听音行为计算疲劳指标并触发分级干预；关键指标在设备本地运算，大模型反馈走云端。</li>
+          <li>用 SQLDelight 按 10 分钟分桶持久化，保证服务中断重建后的数据一致性。</li>
+        </ul>
+        <span class="tag">2026 中国大学生计算机设计大赛 国家级二等奖</span>
+        <p class="foot"><a href="https://gitee.com/letter7/ear-trace">源码（Gitee）</a></p>
+      </article>
+
+      <article class="card">
+        <h3>WorkHelper 工作秘书</h3>
+        <p class="meta">Windows 桌面效率工具 · 独立开发 · 2026.10 起</p>
+        <ul>
+          <li>Rust + Tauri 2 实现全局热键、系统托盘与开机自启，管理桌面外壳与 Node 内核的启动退出生命周期。</li>
+          <li>TypeScript 业务内核按领域、数据访问、服务分层，SQLite 版本化迁移，自动化测试覆盖业务逻辑。</li>
+          <li>交付 Windows NSIS 安装包，完整走过需求、实现、测试、打包。需求拆解与编码阶段使用 AI 工具辅助并逐条验证。</li>
+        </ul>
+        <span class="tag">独立交付 · 已发布安装包</span>
+        <p class="foot"><a href="https://github.com/sugarior/workhelper">源码（GitHub）</a></p>
+      </article>
+
+      <article class="card">
+        <h3>你的第一位 AI 采购下属</h3>
+        <p class="meta">邮件采购 Agent（仓库 CaiYouShu）· Python · 2026.10–11</p>
+        <ul>
+          <li>以 Python 接入 DeepSeek 结构化输出，将采购询价拆为请购单解析、供应商匹配、发出询价、报价校验与入库五段流程，异常项转人工复核。</li>
+          <li>对模型输出设边界：发件人白名单、参数化接口、事务回滚、审计与去重，10 组测试覆盖，经 HTTPS 公网部署。</li>
+        </ul>
+        <span class="tag">2026 苏客松黑客松 · 游园会显眼包奖</span>
+        <p class="foot"><a href="https://github.com/sugarior/CaiYouShu">源码（GitHub）</a></p>
+      </article>
+
+      <article class="card">
+        <h3>zotero-paper-annotation</h3>
+        <p class="meta">Agent Skill · PowerShell · 2026.11</p>
+        <ul>
+          <li>给 Zotero 里的论文做可跳转的批注：按角色固定配色标记论点、方法、证据与局限，产出带 <code>zotero://</code> 链接的阅读笔记。</li>
+          <li>走 Zotero 10 本地写入端点，全程不碰云端、不需要 API key。</li>
+        </ul>
+        <span class="tag">Agent Skill</span>
+        <p class="foot"><a href="https://github.com/sugarior/zotero-paper-annotation">源码（GitHub）</a></p>
+      </article>
+
+    </div>
+    <p class="foot" style="margin-top:16px;font-size:14px;">
+      <a href="https://github.com/sugarior?tab=repositories&amp;q=&amp;type=source">在 GitHub 上看全部自有仓库 →</a>
+    </p>
+  </section>
+
+  <section id="skills" class="wrap">
+    <h2>技能</h2>
+    <div class="rows">
+      <div class="row-item">
+        <div>
+          <div class="t">编程语言</div>
+          <p class="note">Kotlin、Java、Python、C++</p>
+        </div>
+      </div>
+      <div class="row-item">
+        <div>
+          <div class="t">移动端与跨端</div>
+          <p class="note">Kotlin Multiplatform 分层设计与平台能力隔离、Android 前台服务与生命周期管理、SQLDelight 本地持久化、跨端联调</p>
+        </div>
+      </div>
+      <div class="row-item">
+        <div>
+          <div class="t">桌面与工程</div>
+          <p class="note">Rust + Tauri 2、TypeScript 分层、SQLite 版本化迁移、NSIS 安装包交付、自动化测试</p>
+        </div>
+      </div>
+      <div class="row-item">
+        <div>
+          <div class="t">AI 应用</div>
+          <p class="note">借助 AI 工具拆解需求与生成方案并做输出校验；把大模型结构化输出接入业务流程，控制数据质量与操作边界</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="education" class="wrap">
+    <h2>教育与荣誉</h2>
+    <div class="rows">
+      <div class="row-item">
+        <div>
+          <div class="t">厦门大学 · 信息学院 · 软件工程（本科）</div>
+          <p class="note">GPA 3.76/4.00，加权均分 89.33。已获本校推免资格，拟攻读 AIGC 方向硕士。</p>
+        </div>
+        <span class="d">2023.09 – 2027.06（预计）</span>
+      </div>
+      <div class="row-item">
+        <div>
+          <div class="t">2026 中国大学生计算机设计大赛</div>
+          <p class="note">国家级二等奖、福建赛区一等奖（耳迹重构版，四人团队）</p>
+        </div>
+      </div>
+      <div class="row-item">
+        <div>
+          <div class="t">2025 蓝桥杯全国软件和信息技术专业人才大赛</div>
+          <p class="note">Java 软件开发大学 A 组 · 福建赛区一等奖</p>
+        </div>
+      </div>
+      <div class="row-item">
+        <div>
+          <div class="t">2026 全国大学生软件创新大赛</div>
+          <p class="note">华东区域赛二等奖（耳迹早期原型）</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="wrap">
+    <h2>联系</h2>
+    <div class="rows">
+      <div class="row-item">
+        <div>
+          <div class="t">邮箱</div>
+          <p class="note"><a href="mailto:2469660633@qq.com">2469660633@qq.com</a></p>
+        </div>
+      </div>
+      <div class="row-item">
+        <div>
+          <div class="t">代码</div>
+          <p class="note">
+            <a href="https://github.com/sugarior">github.com/sugarior</a> ·
+            <a href="https://gitee.com/letter7">gitee.com/letter7</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<div class="wrap">
+  <footer>
+    <p>郑建捷 · Jianjie Zheng ｜ 本站用 GitHub Pages 托管，纯静态 HTML/CSS，无框架无追踪。<a href="assets/resume.pdf">简历 PDF</a></p>
+  </footer>
+</div>
+
+</body>
+</html>
